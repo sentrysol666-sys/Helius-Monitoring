@@ -1,0 +1,5 @@
+websockets
+asyncio
+aiohttp
+solana
+base58
